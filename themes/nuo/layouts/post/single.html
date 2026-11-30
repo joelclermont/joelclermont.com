@@ -46,9 +46,6 @@
       <p class="post-content" style="background-color: #f4f3f1; border-left: 5px solid #5fbf5e; padding: 0.5rem 1rem; margin-bottom: 0;">
         If you enjoyed this post or want to share your feedback, follow me on Twitter: <a href="https://twitter.com/jclermont" target="_blank">@jclermont</a>.
       </p>
-      <p class="post-content" style="margin-top: 0.5rem; margin-bottom: 0">
-        This site minds its manners and <a href="/post/2020-09/why-i-switched-to-fathom-analytics">doesn't track you at all</a>.
-      </p>
       <p class="post-copyright" style="margin-top: 0.5rem;">
         {{ if .Site.Copyright }}{{ .Site.Copyright }}{{ end }}{{ if gt (div (sub now.Unix .Lastmod.Unix) 86400) 100 }}This post was published <strong>{{ div (sub now.Unix .Lastmod.Unix) 86400 }}</strong> days ago, content in the post may be inaccurate, even wrong now, please take risk yourself.{{ end }}
       </p>
