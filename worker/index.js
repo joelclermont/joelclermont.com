@@ -1,4 +1,5 @@
 import { EmailMessage } from 'cloudflare:email';
+import { trackPageView } from './simplestats.js';
 
 export default {
   async fetch(request, env, ctx) {
@@ -8,7 +9,11 @@ export default {
       return handleContact(request, env, ctx);
     }
 
-    return env.ASSETS.fetch(request);
+    const response = await env.ASSETS.fetch(request);
+
+    trackPageView(request, response, env, ctx);
+
+    return response;
   },
 };
 

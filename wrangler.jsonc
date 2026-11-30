@@ -15,11 +15,22 @@
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": [
+      "/*",
+      "!/css/*",
+      "!/fonts/*",
+      "!/images/*",
+      "!/img/*",
+      "!/js/*",
+      "!/.well-known/*",
+      "!/favicon.ico"
+    ]
   },
   "vars": {
     "CONTACT_FROM": "contact@joelclermont.com",
-    "CONTACT_TO": "me@jclermont.com"
+    "CONTACT_TO": "me@jclermont.com",
+    "SIMPLESTATS_API_URL": "https://ss.masteringlaravel.io/api/v1/",
+    "SIMPLESTATS_HOST": "joelclermont.com"
   },
   "send_email": [
     {
