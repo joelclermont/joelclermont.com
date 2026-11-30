@@ -6,7 +6,18 @@
     "deploy": "hugo --gc --minify && wrangler deploy"
   },
   "devDependencies": {
-    "hugo-extended": "0.167.0",
-    "wrangler": "4.149.0"
+    "hugo-extended": "0.169.0",
+    "wrangler": "4.169.1"
+  },
+  "overrides": {
+    "hugo-extended": {
+      "adm-zip": "0.6.1"
+    }
+  },
+  "allowScripts": {
+    "hugo-extended": true,
+    "esbuild": false,
+    "workerd": false,
+    "fsevents": false
   }
 }
